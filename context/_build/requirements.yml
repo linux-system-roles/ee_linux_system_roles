@@ -1,6 +1,6 @@
 collections:
 - name: ansible.netcommon
-  version: 8.8.0
+  version: 8.8.1
 - name: ansible.posix
   version: 2.2.2
 - name: ansible.utils
@@ -10,4 +10,4 @@ collections:
 - name: community.general
   version: 14.1.0
 - name: fedora.linux_system_roles
-  version: 2.8.0
+  version: 2.9.0
